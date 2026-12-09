@@ -1,7 +1,17 @@
 {
-  "arcanemp": null,
-  "server": { "adresse": "127.0.0.1", "port": 27015 },
+  "arcanemp": {
+    "version": "1.17.4",
+    "url": "https://github.com/myrovexx/zauberschule/releases/download/arcanemp-1.17.4/client.zip",
+    "sha256": "b3ed7821a7afd4d86855277cc1a2ca50afc9ccb41f55a0f5822e513a3c4e9efb"
+  },
+  "server": {
+    "adresse": "127.0.0.1",
+    "port": 27015
+  },
   "neuigkeiten": [
-    { "titel": "Willkommen", "text": "Der Launcher ist in der Testphase. Bald kannst du hier alles mit einem Klick herunterladen und direkt auf den Server joinen." }
+    {
+      "titel": "Download ist da",
+      "text": "Klick auf Download, der Launcher holt alles von selbst. Danach auf Spielen drücken."
+    }
   ]
 }
