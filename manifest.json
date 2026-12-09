@@ -1,0 +1,7 @@
+{
+  "arcanemp": null,
+  "server": { "adresse": "127.0.0.1", "port": 27015 },
+  "neuigkeiten": [
+    { "titel": "Willkommen", "text": "Der Launcher ist in der Testphase. Bald kannst du hier alles mit einem Klick herunterladen und direkt auf den Server joinen." }
+  ]
+}
